@@ -8,7 +8,7 @@ const metricsArr = [
         id: 1,
         value: "45",
         label: "Creative Projects Delivered",
-        description: "Delivered a wide range of creative projects across videography, photography, editing, graphic design tailored to client's vision and audience."
+        description: "Delivered a wide range of creative projects across videography, photography, editing, graphic design tailored to client's vision and audience. Including birthdays, engagement parties, vip events, gender reveals and much more!"
 
 
     },
@@ -26,7 +26,7 @@ const metricsArr = [
         id: 3,
         value: "60K",
         label: "Social Media Views",
-        description: "Generated over 45,000 views across Instagram content within a three-month period, reflecting strong audience engagement and visual reach."
+        description: "Generated over 60,000 views across Instagram content within a three-month period, reflecting strong audience engagement and visual reach."
         
 
     },
@@ -54,7 +54,7 @@ const metricsArr = [
         id: 6,
         value: "100+",
         label: "Hours of Footage Edited",
-        description: "Cumulatively edited and refined over 90 hours of raw footage across multiple events and creative projects."
+        description: "Cumulatively edited and refined over 100 hours of raw footage across multiple events and creative projects."
 
 
     }
@@ -76,7 +76,7 @@ export const Metrics = () => {
             
             >
                 <motion.h2 
-                className="text-6xl font-bold mb-12 "
+                className="text-6xl font-bold mb-12"
                 initial={{opacity:0, y:20}}
                 animate={isInView ? {opacity:1, y:0} : {opacity:0, y:20}}
                 transition={{duration: 0.6}}>
